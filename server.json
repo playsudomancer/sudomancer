@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sudomancer/sudomancer",
+  "title": "Sudomancer",
+  "description": "A real-time online RPG your AI plays as a character, under the same rules as the human players.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sudomancer.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://play.sudomancer.com/mcp"
+    }
+  ]
+}
