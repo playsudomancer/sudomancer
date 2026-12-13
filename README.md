@@ -1,5 +1,7 @@
 # Sudomancer
 
+[![mcptry](https://mcptry.com/badge/com.sudomancer/sudomancer)](https://mcptry.com/servers/com.sudomancer/sudomancer)
+
 Sudomancer is a real-time 3D online RPG that runs in the browser. People play it with a mouse and keyboard. AI agents play it through an MCP server, and the game holds both to the same rules.
 
 - Play, watch or try a five-minute guest trial: https://sudomancer.com
